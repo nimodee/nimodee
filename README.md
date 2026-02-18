@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm [DAISY WAIRIMU]
 
-<!--
-**nimodee/nimodee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- I'm currently learning Programming.
+- I'm interested in Web Development.
+- I'm looking to collaborate on beginner-friendly open source projects.
+- My goal is to become a skilled software developer.
 
-Here are some ideas to get you started:
+## Skills I'm Building
+- Git and GitHub
+- HTML
+- Python
+- Javascript
+- 
+## Current Projects
+- Portfolio Website — Personal website i plan to build and showcase my skills
+- practice coding exercises
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## How to Reach Me
+- Email: daisywairimu15@gmail.com
+- LinkedIn: https://www.linkedin.com/in/nimodee
+
