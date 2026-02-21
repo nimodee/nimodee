@@ -54,10 +54,9 @@ Code block
 print("Hello, Github!")
 
 
-
 Blockquotes
 
-Consistency is the key to success.
+>consistency is the key to success.
 
 About Me
 
@@ -75,8 +74,6 @@ https:/github/nimodee
 
 ---
 
-markdown
->consistency is the key to success
 
 
 
