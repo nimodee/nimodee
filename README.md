@@ -1,5 +1,5 @@
 
-# Hi, I'm [DAISY WAIRIMU]
+# Hi, I'm DAISY WAIRIMU
 
 ## About Me
 - I'm currently learning Programming.
@@ -12,13 +12,22 @@
 - HTML
 - Python
 - Javascript
-- 
+- CSS
+ 
 ## Current Projects
-- Portfolio Website — Personal website i plan to build and showcase my skills
-- practice coding exercises
+- Building my portfolio website..
+- ### Hospital Management System - Dev-Nexus Kenya
+- Currently working on a hospital management system project focused on improving healthcare operations through digital solutions.
+  
+
+  
+Currently learning
+-Javascript
+-Backend development fundamentals
+-Git collaboration workflows.
 
 ## How to Reach Me
 - Email: daisywairimu15@gmail.com
-- LinkedIn: https://www.linkedin.com/in/nimodee
+
 
 
